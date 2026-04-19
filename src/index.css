@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cormorant Garamond", ui-serif, Georgia, serif;
+  --font-body: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+
+  /* Rose pink luxury palette */
+  --color-wedding-ivory: #fdf8fa;
+  --color-wedding-cream: #f9eef2;
+  --color-wedding-champagne: #efd6dc;
+  --color-wedding-blush: #f0c4d4;
+  --color-wedding-rose: #c76b85;
+  --color-wedding-maroon: #6b3d4a;
+  --color-wedding-peach: #f5d0dc;
+  --color-wedding-gold: #c9a088;
+  --color-wedding-rose-gold: #b8959a;
+  --color-wedding-deep: #3d2a32;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-wedding-ivory text-wedding-deep antialiased font-body;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
+
+.focus-ring {
+  @apply outline-none ring-2 ring-wedding-rose-gold/55 ring-offset-2 ring-offset-wedding-ivory;
+}
