@@ -26,7 +26,7 @@ export function HeroVideo({ video, names, tagline, reducedMotion }) {
           playsInline
           poster={video.poster}
         >
-          <source src="/src/videos/pre-wedding.mp4" type="video/mp4" />
+          <source src="./pre-wedding.mp4" type="video/mp4" />
         </video>
         <div className="absolute inset-0 bg-gradient-to-b from-wedding-maroon/55 via-wedding-deep/25 to-wedding-ivory/95" />
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_transparent_0%,_rgba(45,26,31,0.5)_100%)]" />
