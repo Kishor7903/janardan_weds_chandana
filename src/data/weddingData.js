@@ -51,10 +51,8 @@ export const weddingConfig = {
 
   venue: {
     name: "Chilgadda",
-    /** Google Maps embed URL (Share → Embed map). Replace with your venue's embed. */
     mapEmbedUrl:
       "https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d1243.6217726681884!2d86.01227174695663!3d23.566285611045483!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMjPCsDMzJzU3LjgiTiA4NsKwMDAnNDQuMyJF!5e1!3m2!1sen!2sin!4v1783272544159!5m2!1sen!2sin",
-    /** Full Google Maps URL for “Get directions” (place link). */
     directionsUrl: "https://maps.app.goo.gl/LecZXipToyagQCWH6?g_st=ac",
   },
 
