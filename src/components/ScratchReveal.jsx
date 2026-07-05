@@ -297,7 +297,7 @@ export function ScratchReveal({ config, reducedMotion }) {
               )}
             </AnimatePresence>
 
-            <AnimatePresence>
+            {/* <AnimatePresence>
               {revealed && (
                 <motion.div
                   className="pointer-events-none absolute inset-0 z-[2] flex items-center justify-center"
@@ -318,7 +318,7 @@ export function ScratchReveal({ config, reducedMotion }) {
                   </motion.div>
                 </motion.div>
               )}
-            </AnimatePresence>
+            </AnimatePresence> */}
           </div>
         </motion.div>
       </div>

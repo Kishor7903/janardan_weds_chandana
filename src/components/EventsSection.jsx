@@ -68,19 +68,7 @@ export function EventsSection({ events, reducedMotion }) {
                             <dt className="shrink-0 font-medium text-wedding-rose">
                               Date
                             </dt>
-                            <dd>{ev.date}</dd>
-                          </div>
-                          <div className="flex flex-col gap-0.5 sm:flex-row sm:gap-3">
-                            <dt className="shrink-0 font-medium text-wedding-rose">
-                              Time
-                            </dt>
-                            <dd>{ev.time}</dd>
-                          </div>
-                          <div className="flex flex-col gap-0.5 sm:flex-row sm:gap-3">
-                            <dt className="shrink-0 font-medium text-wedding-rose">
-                              Venue
-                            </dt>
-                            <dd>{ev.venue}</dd>
+                            <dd className="text-base font-semibold">{ev.date}</dd>
                           </div>
                         </dl>
                       </div>

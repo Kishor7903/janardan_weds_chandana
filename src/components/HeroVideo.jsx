@@ -19,7 +19,7 @@ export function HeroVideo({ video, names, tagline, reducedMotion }) {
     >
       <motion.div style={{ y, opacity }} className="absolute inset-0">
         <video
-          className="h-full w-full object-cover"
+          className="h-full w-full object-cover opacity-90"
           autoPlay
           muted
           loop
@@ -33,27 +33,19 @@ export function HeroVideo({ video, names, tagline, reducedMotion }) {
       </motion.div>
 
       <div className="relative z-10 flex w-full flex-col items-center justify-center px-6 pb-28 pt-24 text-center">
-        <motion.p
-          initial={reduced ? false : { opacity: 0, y: 24 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.9, delay: 0.15, ease: [0.22, 1, 0.36, 1] }}
-          className="mb-4 font-body text-xs uppercase tracking-[0.45em] text-wedding-champagne/95"
-        >
-          Save the date
-        </motion.p>
         <motion.h1
           initial={reduced ? false : { opacity: 0, y: 28 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.95, delay: 0.35, ease: [0.22, 1, 0.36, 1] }}
-          className="max-w-4xl font-display text-5xl font-semibold leading-tight text-wedding-ivory drop-shadow-md sm:text-6xl md:text-7xl"
+          className="w-screen font-display text-[44px] font-extrabold leading-tight text-wedding-ivory drop-shadow-md sm:text-6xl md:text-7xl"
         >
-          {names}
+          Janardan Prasad <br />&<br />Chandana Kumari
         </motion.h1>
         <motion.p
           initial={reduced ? false : { opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.85, delay: 0.6, ease: [0.22, 1, 0.36, 1] }}
-          className="mt-6 max-w-xl font-body text-lg text-wedding-cream/95 sm:text-xl"
+          className="mt-6 max-w-xl font-body text-base text-wedding-cream/95 sm:text-xl"
         >
           {tagline}
         </motion.p>

@@ -20,6 +20,33 @@ export function BlessingForm({
   const [errors, setErrors] = useState({})
   const [success, setSuccess] = useState(false)
 
+  const handlePhoneChange = (e) => {
+    const value = e.target.value;
+  
+    // Allow only digits
+    if (!/^\d*$/.test(value)) {
+      setErrors("Invalid Phone Number.");
+      return;
+    }
+  
+    // Restrict to 10 digits
+    if (value.length > 10) {
+      setErrors("Number cannot exceed 10 digits.");
+      return;
+    }
+  
+    setPhone(value);
+  
+    // Validation
+    if (value.length === 0) {
+      setErrors("");
+    } else if (value.length < 10) {
+      setErrors("Phone number must be 10 digits.");
+    } else {
+      setErrors("");
+    }
+  };
+
   const validate = () => {
     const next = {}
     if (!name.trim()) next.name = "Please enter your name"
@@ -36,12 +63,12 @@ export function BlessingForm({
     if (!validate()) return
     setSuccess(true)
     const body = [
+      `${message.trim()}`,
+      "",
       `Blessings for ${coupleNames}`,
       "",
       `Name: ${name.trim()}`,
       `Phone: ${phone.trim()}`,
-      "",
-      message.trim(),
     ].join("\n")
     const url = buildWhatsAppUrl(whatsappPhoneDigits, body)
     window.setTimeout(() => {
@@ -109,11 +136,11 @@ export function BlessingForm({
               <input
                 id="guest-phone"
                 name="phone"
-                type="tel"
+                type="number"
                 autoComplete="tel"
                 inputMode="tel"
                 value={phone}
-                onChange={(e) => setPhone(e.target.value)}
+                onChange={handlePhoneChange}
                 className="mt-2 w-full rounded-xl border border-wedding-champagne/70 bg-white/90 px-4 py-3 font-body text-wedding-deep shadow-inner outline-none transition focus:border-wedding-gold/60 focus:ring-2 focus:ring-wedding-gold/35"
                 placeholder="+91 …"
               />

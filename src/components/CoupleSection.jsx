@@ -29,47 +29,16 @@ export function CoupleSection({ couple, reducedMotion }) {
         />
 
         <div className="mt-16 grid gap-12 lg:grid-cols-2 lg:gap-16">
-          <motion.article
-            {...fadeUp(0, reducedMotion)}
-            className="group relative overflow-hidden rounded-2xl border border-wedding-champagne/50 bg-white/60 p-2 shadow-[0_24px_60px_-20px_rgba(92,45,58,0.18)] backdrop-blur-sm"
-          >
-            <div className="overflow-hidden rounded-xl">
-              <img
-                src={couple.bride.photo}
-                alt={couple.bride.photoAlt}
-                className="aspect-[4/5] w-full object-cover transition duration-700 group-hover:scale-[1.03]"
-                loading="lazy"
-              />
-            </div>
-            <div className="px-4 pb-6 pt-8 text-center lg:text-left">
-              <h3 className="font-display text-3xl font-semibold text-wedding-maroon">
-                {couple.bride.name}
-              </h3>
-              <p className="mt-2 font-body text-sm uppercase tracking-[0.2em] text-wedding-rose">
-                Bride
-              </p>
-              <p className="mt-4 font-body text-sm leading-relaxed text-wedding-deep/80">
-                {couple.bride.familyLine}
-              </p>
-              <p className="mt-3 font-body text-base leading-relaxed text-wedding-deep/75">
-                {couple.bride.intro}
-              </p>
-            </div>
-            <div
-              className="pointer-events-none absolute -right-6 top-10 h-24 w-24 rounded-full bg-wedding-blush/30 blur-2xl"
-              aria-hidden
-            />
-          </motion.article>
 
           <motion.article
             {...fadeUp(1, reducedMotion)}
             className="group relative overflow-hidden rounded-2xl border border-wedding-champagne/50 bg-white/60 p-2 shadow-[0_24px_60px_-20px_rgba(92,45,58,0.18)] backdrop-blur-sm lg:mt-16"
           >
-            <div className="overflow-hidden rounded-xl lg:order-2">
+            <div className="overflow-hidden rounded-xl lg:order-2 shadow-md">
               <img
                 src={couple.groom.photo}
                 alt={couple.groom.photoAlt}
-                className="aspect-[4/5] w-full object-cover transition duration-700 group-hover:scale-[1.03]"
+                className="aspect-[4/5] w-full object-cover transition duration-700 group-hover:scale-[1.03] border border-slate-200 rounded-xl"
                 loading="lazy"
               />
             </div>
@@ -89,6 +58,38 @@ export function CoupleSection({ couple, reducedMotion }) {
             </div>
             <div
               className="pointer-events-none absolute -left-6 bottom-16 h-28 w-28 rounded-full bg-wedding-peach/40 blur-2xl"
+              aria-hidden
+            />
+          </motion.article>
+
+          <motion.article
+            {...fadeUp(0, reducedMotion)}
+            className="group relative overflow-hidden rounded-2xl border border-wedding-champagne/50 bg-white/60 p-2 shadow-[0_24px_60px_-20px_rgba(92,45,58,0.18)] backdrop-blur-sm"
+          >
+            <div className="overflow-hidden rounded-xl lg:order-2 shadow-md">
+              <img
+                src={couple.bride.photo}
+                alt={couple.groom.photoAlt}
+                className="aspect-[4/5] w-full object-cover transition duration-700 group-hover:scale-[1.03] border border-slate-200 rounded-xl"
+                loading="lazy"
+              />
+            </div>
+            <div className="px-4 pb-6 pt-8 text-center lg:text-left">
+              <h3 className="font-display text-3xl font-semibold text-wedding-maroon">
+                {couple.bride.name}
+              </h3>
+              <p className="mt-2 font-body text-sm uppercase tracking-[0.2em] text-wedding-rose">
+                Bride
+              </p>
+              <p className="mt-4 font-body text-sm leading-relaxed text-wedding-deep/80">
+                {couple.bride.familyLine}
+              </p>
+              <p className="mt-3 font-body text-base leading-relaxed text-wedding-deep/75">
+                {couple.bride.intro}
+              </p>
+            </div>
+            <div
+              className="pointer-events-none absolute -right-6 top-10 h-24 w-24 rounded-full bg-wedding-blush/30 blur-2xl"
               aria-hidden
             />
           </motion.article>
